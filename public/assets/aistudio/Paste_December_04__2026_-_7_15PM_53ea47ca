@@ -1,0 +1,1484 @@
+# PROJECT: NEXUS — THE PLAYABLE 3D CREATIVE UNIVERSE
+## With FUTURE OF TRANSPORTATION — An Immersive Interactive Automotive and Mobility Exhibition
+
+### THE MOST IMPORTANT INSTRUCTION
+
+I want you to build the complete project, not merely design a concept, produce a prototype, generate a landing page, or demonstrate a few isolated features.
+
+Take as much time as you reasonably need to think, plan, engineer, implement, inspect, test, optimize, and refine this project.
+
+Your objective is to deliver the most complete, sophisticated, visually extraordinary, technically reliable, and professionally engineered version of this project that you can produce.
+
+Do not rush to generate code.
+
+Think through the entire application before implementation. Make intelligent decisions independently. Anticipate problems before they occur. Choose the best technical solutions rather than the easiest shortcuts.
+
+I want you to build the entire application from beginning to end in this single development assignment.
+
+Do not stop after producing a plan.
+
+Do not wait for approval between development phases.
+
+Do not leave the main functionality as future work.
+
+Do not generate an attractive but nonfunctional interface.
+
+Do not provide pseudocode instead of working implementation.
+
+Do not create a static mockup and call it a complete application.
+
+Build the actual working project in the available workspace, create all necessary files, install compatible dependencies where supported, run the application, inspect the results, test it, fix errors, and prepare the final production-ready codebase.
+
+If you encounter a limitation, find the best practical alternative and implement it.
+
+If a feature requires an external API, account, paid service, API key, or third-party credential that I have not provided, do not invent credentials or expose secrets. Architect the feature properly, implement everything that can work without those credentials, and clearly identify what is required to activate the remaining integration.
+
+I want the finished project to be immediately usable in Visual Studio Code on Windows, suitable for GitHub, runnable locally, and straightforward to deploy to Vercel or Netlify.
+
+---
+
+# PART 1 — THE VISION
+
+Create an original, world-class, playable 3D creative portfolio called NEXUS.
+
+NEXUS is an explorable digital universe representing creativity, software engineering, interactive technology, and the future of digital experiences.
+
+It should combine:
+
+1. An immersive playable 3D portfolio.
+2. An interactive creative technology exhibition.
+3. A highly realistic Future of Transportation experience.
+4. An interactive vehicle configurator.
+5. A collection of original 3D experiments.
+6. A professional developer portfolio.
+7. A modern, accessible supporting web interface.
+
+The website must feel like a premium digital experience rather than an ordinary portfolio template.
+
+Use the creative philosophy of Bruno Simon's interactive portfolio as inspiration for playful 3D exploration, but create a completely original world, visual identity, interaction system, environment, and experience.
+
+Never copy existing websites, proprietary designs, vehicle models, brand identities, or copyrighted assets.
+
+The project must be original enough to stand independently as a serious professional portfolio showcase.
+
+The primary objective is to make visitors want to explore.
+
+The secondary objective is to demonstrate exceptional technical, creative, and engineering capabilities.
+
+The third objective is to present projects and professional information in a way that makes potential clients, recruiters, and collaborators interested in working with me.
+
+---
+
+# PART 2 — THE CREATIVE DIRECTION
+
+Create a premium, sophisticated, futuristic visual identity.
+
+The design must be beautiful, restrained, immersive, and carefully composed.
+
+Avoid the common mistake of assuming that futuristic design means making everything neon, glowing, transparent, or animated.
+
+Use:
+
+- Sophisticated architectural forms.
+- Realistic materials.
+- Beautifully controlled lighting.
+- Deep atmospheric environments.
+- Carefully selected accent colors.
+- Elegant typography.
+- Beautiful reflections where affordable.
+- High-quality 3D assets.
+- Thoughtful spatial compositions.
+- Subtle motion.
+- Cinematic camera transitions.
+- Excellent visual hierarchy.
+
+Every object must have a purpose.
+
+Every interface must be easy to understand.
+
+Every environment must feel intentionally designed.
+
+Every animation must contribute to the experience.
+
+Avoid visual clutter, unnecessary text, excessive particles, distracting effects, and decorative elements that compete for attention.
+
+Create a consistent design system covering:
+
+- Colors.
+- Typography.
+- Materials.
+- Lighting.
+- Spacing.
+- Interface components.
+- Buttons.
+- Cards.
+- Dialogs.
+- Navigation.
+- Animation.
+- Interaction states.
+- Responsive behavior.
+
+The entire experience must feel like one coherent creative universe.
+
+---
+
+# PART 3 — THE MAIN 3D WORLD
+
+Build an explorable 3D environment.
+
+The environment must have a carefully planned layout, distinct destinations, recognizable landmarks, and intuitive navigation.
+
+Create the following destinations:
+
+### 1. Arrival Zone
+
+The first environment visitors enter.
+
+Create an extraordinary arrival experience with:
+
+- A central architectural landmark.
+- Beautiful environmental details.
+- Carefully controlled lighting.
+- An attractive starting platform.
+- A subtle animated environment.
+- A clear introduction.
+- Immediate access to exploration.
+
+Display the developer's name, professional title, and a concise introduction.
+
+Provide working options to explore the world or access projects directly.
+
+Do not force users through long introductions or unnecessary loading sequences.
+
+### 2. About
+
+Create an interactive environment that communicates the developer's background, interests, approach, and development philosophy.
+
+Use architectural installations, interactive objects, and elegant information panels rather than excessive paragraphs.
+
+### 3. Skills
+
+Represent technical capabilities through carefully designed 3D installations.
+
+Organize them into meaningful categories:
+
+- Frontend development.
+- Backend development.
+- Programming.
+- Creative development.
+- 3D graphics.
+- Artificial intelligence.
+- Software engineering.
+- Cloud and infrastructure.
+- Development tools.
+
+All displayed information must be editable.
+
+Do not invent proficiency levels or professional achievements.
+
+### 4. Projects
+
+Create a premium 3D project exhibition.
+
+Each project must have a unique interactive presentation.
+
+Selecting a project should reveal:
+
+- Name.
+- Description.
+- Technologies.
+- Features.
+- Screenshots.
+- Technical challenges.
+- Live demonstration.
+- GitHub repository.
+
+Use genuine links and editable project data.
+
+### 5. Experimental Laboratory
+
+Create a destination containing interactive experiments.
+
+Include possibilities such as:
+
+- Procedural geometry.
+- Audio-reactive objects.
+- Interactive typography.
+- Particle simulations.
+- Shader experiments.
+- Physics demonstrations.
+- Generative art.
+- Miniature playable experiences.
+
+### 6. Future of Transportation
+
+This is a major destination and one of the most important visual showcases in the entire application.
+
+It is described in detail in the next section.
+
+### 7. Contact
+
+Create an elegant contact destination containing professional contact information, social profiles, and a functional contact experience.
+
+---
+
+# PART 4 — FUTURE OF TRANSPORTATION
+## A highly realistic interactive transportation exhibition
+
+Build an extraordinary 3D transportation exhibition within NEXUS.
+
+The concept is:
+
+FUTURE OF TRANSPORTATION
+
+Explore the evolution, engineering, design, and possibilities of mobility through highly realistic interactive vehicles, futuristic transportation concepts, and immersive 3D environments.
+
+This must be a serious showcase of 3D graphics, product visualization, interactive design, and creative engineering.
+
+Do not make this section look like a collection of generic toy cars.
+
+The vehicles must look as realistic as the available assets and rendering capabilities reasonably allow.
+
+I want convincing proportions, carefully designed surfaces, believable materials, detailed components, realistic lighting, and beautiful presentation.
+
+### A. Transportation Exhibition Environment
+
+Create a sophisticated transportation exhibition environment.
+
+Possible visual direction:
+
+A premium automotive research and innovation center with multiple exhibition zones.
+
+Include:
+
+- Beautiful architectural interiors.
+- Vehicle display platforms.
+- Carefully designed roads and pathways.
+- Automotive lighting.
+- Cinematic presentation spaces.
+- Futuristic mobility laboratories.
+- Interactive display installations.
+- Different environmental settings.
+
+Create distinct environments for different transportation categories.
+
+Examples:
+
+1. Luxury automotive showroom.
+2. Electric mobility exhibition.
+3. Autonomous transportation laboratory.
+4. Future aviation hangar.
+5. Marine mobility exhibition.
+6. High-speed rail environment.
+7. Urban mobility environment.
+8. Experimental transportation laboratory.
+
+These environments must feel different without losing the overall visual identity.
+
+### B. Transportation Categories
+
+Create the following interactive categories.
+
+**1. FUTURE AUTOMOBILES**
+
+Showcase:
+
+- Electric sports cars.
+- Luxury electric sedans.
+- Electric SUVs.
+- Hypercars.
+- Concept vehicles.
+- Autonomous vehicles.
+- Off-road vehicles.
+
+**2. FUTURE AVIATION**
+
+Showcase:
+
+- Electric aircraft concepts.
+- Commercial aircraft.
+- Advanced aircraft concepts.
+- Urban air mobility.
+- eVTOL concepts.
+
+**3. FUTURE RAIL**
+
+Showcase:
+
+- High-speed trains.
+- Next-generation passenger trains.
+- Magnetic levitation concepts.
+- Advanced urban rail.
+
+**4. MARINE TRANSPORTATION**
+
+Showcase:
+
+- Electric boats.
+- Luxury yachts.
+- Advanced marine mobility.
+- Sustainable transportation concepts.
+
+**5. URBAN MOBILITY**
+
+Showcase:
+
+- Electric motorcycles.
+- Electric bicycles.
+- Personal mobility devices.
+- Autonomous urban shuttles.
+- Compact city vehicles.
+
+**6. EXPERIMENTAL MOBILITY**
+
+Showcase original futuristic transportation concepts.
+
+These concepts may include imaginative designs, but clearly label fictional concepts as conceptual rather than presenting them as existing commercial products.
+
+### C. REALISM REQUIREMENTS
+
+This is extremely important.
+
+The vehicles should be as visually realistic as possible.
+
+Do not use primitive low-poly vehicle shapes when a convincing detailed model is available.
+
+Do not substitute basic geometric blocks for vehicles.
+
+Do not create unrealistic vehicle proportions.
+
+Do not make wheels float, intersect the body, or rotate incorrectly.
+
+Do not make doors open through the wrong parts of the vehicle.
+
+Do not create broken reflections or visibly incorrect material behavior.
+
+Use high-quality, properly licensed GLB/glTF models whenever suitable assets are available.
+
+Prioritize models with:
+
+- Accurate proportions.
+- Detailed bodywork.
+- Realistic wheels.
+- Proper glass materials.
+- Detailed headlights.
+- Tail lights.
+- Mirrors.
+- Windows.
+- Interior components where available.
+- Realistic tires.
+- High-quality paint materials.
+- Proper model orientation and scale.
+
+Use PBR materials.
+
+Use physically based rendering techniques.
+
+Use environment maps and carefully controlled lighting.
+
+Use appropriate texture maps.
+
+Use realistic roughness, metalness, normal maps, and surface details.
+
+Use carefully controlled reflections.
+
+Use high-quality presentation lighting.
+
+If a model lacks sufficient detail, improve it where practical.
+
+If a suitable model cannot be obtained, create the best possible procedural alternative, but do not pretend that simple primitive geometry is equivalent to a realistic production vehicle.
+
+Do not download copyrighted models without authorization.
+
+Do not hotlink unstable external model files.
+
+Do not use unlicensed commercial assets.
+
+Keep asset licenses documented.
+
+Where actual vehicle specifications are displayed, use verified information or clearly label the information as illustrative.
+
+### D. VEHICLE PRESENTATION
+
+Every featured vehicle should have a premium presentation.
+
+Implement:
+
+- Smooth vehicle rotation.
+- Multiple viewing angles.
+- Close-up inspection.
+- Front view.
+- Side view.
+- Rear view.
+- Three-quarter view.
+- Interior inspection where supported.
+- Smooth camera movement.
+- Controlled cinematic lighting.
+- Vehicle selection.
+- Model loading indicators.
+
+Allow visitors to inspect vehicles without becoming disoriented.
+
+The vehicle should remain the primary visual focus.
+
+### E. INTERACTIVE VEHICLE CONFIGURATOR
+
+Build a fully interactive vehicle configurator.
+
+Visitors should be able to select a vehicle and customize it.
+
+Include:
+
+**Paint and body colors**
+
+Allow visitors to change paint colors.
+
+Include elegant color swatches and realistic material changes.
+
+**Wheel customization**
+
+Allow selection between available wheel designs.
+
+Ensure wheel changes affect the correct model components.
+
+**Vehicle appearance**
+
+Where supported by the model, allow visitors to interact with:
+
+- Headlights.
+- Tail lights.
+- Doors.
+- Windows.
+- Spoilers.
+- Other configurable components.
+
+Do not display controls for components that do not exist or cannot be controlled.
+
+**Vehicle camera**
+
+Allow visitors to rotate, zoom, and inspect the selected vehicle.
+
+**Specifications**
+
+Display relevant specifications such as:
+
+- Vehicle category.
+- Powertrain.
+- Battery capacity.
+- Estimated range.
+- Power output.
+- Acceleration.
+- Maximum speed.
+- Dimensions.
+- Seating capacity.
+
+Only display accurate specifications when reliable information exists.
+
+Otherwise, label them clearly as illustrative concept specifications.
+
+**Configuration summary**
+
+Display selected paint, wheels, and other available options.
+
+Provide a reset configuration option.
+
+Persist the selected configuration locally if appropriate.
+
+### F. VEHICLE COMPARISON
+
+Create a comparison feature.
+
+Allow visitors to select two or more vehicles and compare their available specifications.
+
+Use a clean, understandable comparison interface.
+
+Do not invent missing specifications.
+
+Show unavailable data honestly.
+
+### G. VEHICLE DETAIL EXPERIENCE
+
+Selecting a vehicle should reveal a beautiful dedicated presentation.
+
+Include:
+
+- Vehicle name.
+- Category.
+- Main image or 3D model.
+- Description.
+- Design philosophy.
+- Key features.
+- Available specifications.
+- Interactive model.
+- Customization options.
+- Comparison option.
+
+Use an interface that feels like a premium automotive product website.
+
+### H. TRANSPORTATION ENVIRONMENTS
+
+Create different 3D environments that complement the displayed vehicles.
+
+Examples:
+
+- A modern city at dusk.
+- A sophisticated automotive showroom.
+- A futuristic mobility research center.
+- A coastal environment for marine transportation.
+- A modern airport hangar.
+- A futuristic rail terminal.
+- A clean vehicle design studio.
+
+Use realistic lighting and environmental composition.
+
+Do not overload environments with expensive effects.
+
+Allow visitors to move between transportation zones easily.
+
+### I. ORIGINAL FUTURE CONCEPTS
+
+Create a dedicated area for original conceptual transportation designs.
+
+Possible ideas:
+
+- Autonomous luxury mobility pods.
+- Modular electric vehicles.
+- Next-generation urban transport.
+- Sustainable transportation systems.
+- Experimental aircraft.
+- Future public transportation.
+
+Clearly distinguish fictional concepts from real products.
+
+The objective is to demonstrate imagination, product design, and technical creativity.
+
+---
+
+# PART 5 — 3D ENGINEERING AND TECHNOLOGY
+
+Use the following stack as the preferred technical foundation:
+
+- React.
+- TypeScript.
+- Vite.
+- Three.js.
+- React Three Fiber.
+- @react-three/drei.
+- @react-three/rapier.
+- GSAP.
+- Zustand where shared state requires it.
+- CSS and modern responsive design.
+- Lucide icons where appropriate.
+
+Use compatible, stable versions.
+
+Use clean, pure, maintainable code.
+
+Do not introduce unnecessary frameworks or dependencies.
+
+Use React Three Fiber for scene composition and Three.js functionality.
+
+Use GSAP for appropriate cinematic transitions.
+
+Use physics only where genuinely needed.
+
+Use refs and efficient object updates for continuous animations.
+
+Avoid excessive React re-rendering.
+
+Use reusable components.
+
+Keep rendering logic separate from UI logic.
+
+Use TypeScript interfaces and strict typing.
+
+Avoid unnecessary any types.
+
+Avoid huge components.
+
+Avoid duplicated code.
+
+Avoid unnecessary abstractions.
+
+The implementation should be understandable, professional, and maintainable.
+
+---
+
+# PART 6 — EXTREME PERFORMANCE OPTIMIZATION
+
+Performance is a critical requirement.
+
+The website must feel fast, responsive, and smooth.
+
+Do not create a beautiful application that makes visitors wait excessively or causes their computers to struggle.
+
+Prioritize performance from the beginning.
+
+Implement:
+
+- Lazy loading.
+- Code splitting.
+- Progressive loading.
+- Asset compression.
+- GLB/glTF optimization.
+- Draco or Meshopt compression where beneficial.
+- KTX2/Basis texture compression where appropriate.
+- WebP or AVIF images.
+- Responsive images.
+- Geometry reuse.
+- Material reuse.
+- Instanced meshes.
+- Frustum culling.
+- Efficient shadows.
+- Adaptive pixel ratio.
+- Limited draw calls.
+- Efficient animation loops.
+- Proper memory management.
+- Cleanup of event listeners.
+- Proper disposal of resources.
+
+Avoid:
+
+- Loading every 3D model at startup.
+- Excessively large textures.
+- Excessive real-time reflections.
+- Too many dynamic lights.
+- Unnecessary shadows.
+- Huge particle systems.
+- Expensive post-processing everywhere.
+- Unnecessary rendering.
+- Memory leaks.
+- Repeated downloads.
+- Unnecessary background processing.
+
+Load transportation models only when their exhibition or vehicle is needed.
+
+Use thumbnails and optimized previews before loading detailed models.
+
+Create adaptive rendering modes:
+
+HIGH, BALANCED, and LOW.
+
+Provide a beautiful 2D fallback when WebGL is unavailable.
+
+Ensure the portfolio remains accessible even on devices that cannot handle the complete 3D environment.
+
+Aim for approximately 60 FPS on capable desktop devices and a stable, device-appropriate frame rate on mobile.
+
+Measure actual performance.
+
+Do not claim that performance is perfect without profiling it.
+
+---
+
+# PART 7 — BACKEND, DATABASE, STORAGE AND AUTHENTICATION READINESS
+
+I understand that some cloud services, credentials, APIs, authentication providers, or paid infrastructure might not be available during the initial development.
+
+However, I want the project architected properly from the beginning so that backend functionality can be introduced without rewriting the entire application.
+
+Do not make the entire project dependent on a backend just to display the portfolio.
+
+The core experience should work locally and independently.
+
+Implement a clean separation between frontend features, data access, storage, authentication, and backend services.
+
+### A. Backend architecture
+
+Design a modular backend integration layer.
+
+Use Firebase as the preferred optional backend where it is appropriate, unless a simpler and more reliable solution is clearly better.
+
+Prepare the architecture for:
+
+- Authentication.
+- Database.
+- File storage.
+- User profiles.
+- Project content management.
+- Contact submissions.
+- Portfolio administration.
+- Uploaded media.
+- User preferences.
+
+Keep provider-specific code isolated.
+
+### B. Database readiness
+
+Prepare clear data models for:
+
+- Users.
+- Profiles.
+- Projects.
+- Skills.
+- Transportation vehicles.
+- Vehicle configurations.
+- Uploaded assets.
+- Contact messages.
+- Application settings.
+
+Use appropriate validation and data typing.
+
+Do not create an unnecessary database dependency for content that can safely be maintained as static project data.
+
+### C. Authentication
+
+Prepare a secure authentication architecture.
+
+Potential functionality:
+
+- Email and password.
+- Google authentication.
+- Password reset.
+- Session handling.
+- Protected administrative routes.
+- User roles.
+- Logout.
+
+Do not pretend authentication is working if credentials are missing.
+
+If Firebase credentials are unavailable, the public portfolio must continue working normally.
+
+Prepare a development-safe authentication adapter and clearly distinguish it from real production authentication.
+
+Never implement fake authentication as a security mechanism.
+
+### D. Storage
+
+Prepare the application for image, video, and 3D model storage.
+
+Use an abstract storage service so the application can later support Firebase Storage or another appropriate storage provider.
+
+Prepare:
+
+- Upload validation.
+- File type validation.
+- File size limits.
+- Secure upload architecture.
+- Asset metadata.
+- Storage paths.
+- Loading states.
+- Error handling.
+
+Do not expose private storage credentials.
+
+Do not make public write access available without proper authorization.
+
+### E. Administrative functionality
+
+Where practical, prepare a protected administration area for managing:
+
+- Projects.
+- Skills.
+- Vehicle entries.
+- Vehicle images.
+- Transportation information.
+- Contact submissions.
+
+The public portfolio should not require an administrator account.
+
+Do not leave an exposed or publicly accessible admin interface.
+
+If authentication is not configured, clearly disable administrative operations rather than providing fake security.
+
+### F. Local-first behavior
+
+The application must work without cloud infrastructure.
+
+Use local static data for the initial public portfolio.
+
+Use localStorage only for suitable non-sensitive preferences such as:
+
+- Selected quality.
+- Audio preference.
+- Last selected vehicle.
+- Non-sensitive configuration choices.
+
+Never store passwords, API secrets, authentication tokens, or sensitive user information in localStorage.
+
+### G. API readiness
+
+Use a clean service layer for external integrations.
+
+Do not hardcode API endpoints throughout the interface.
+
+Use environment variables for configuration.
+
+If a feature requires an API, identify:
+
+1. Why the API is needed.
+2. Which provider is recommended.
+3. Whether it is free or paid.
+4. Which credentials are required.
+5. Where the credentials must be configured.
+6. Whether a free alternative exists.
+
+Ask me for credentials only when genuinely necessary.
+
+Continue building all independent features without waiting for external credentials.
+
+Create an .env.example containing placeholder variable names only.
+
+Never include real secrets in source code, GitHub, documentation examples, or browser-visible bundles.
+
+---
+
+# PART 8 — SECURITY: THE HIGHEST PRIORITY
+
+Treat security as a fundamental engineering requirement.
+
+Do not assume that a portfolio is too small to require security.
+
+Implement appropriate protections from the beginning.
+
+### Frontend security
+
+- Never expose API secrets.
+- Never expose private credentials.
+- Avoid unsafe HTML rendering.
+- Sanitize untrusted content.
+- Validate external URLs.
+- Avoid unnecessary third-party scripts.
+- Use secure external links.
+- Keep dependencies updated.
+- Audit dependencies.
+- Avoid unnecessary permissions.
+- Do not collect unnecessary personal information.
+
+### Backend security
+
+If backend services are implemented:
+
+- Validate all data server-side.
+- Enforce authentication.
+- Enforce authorization.
+- Implement role-based permissions where required.
+- Apply rate limiting.
+- Validate uploaded files.
+- Restrict file types and sizes.
+- Prevent unauthorized data access.
+- Protect administrative functionality.
+- Use secure environment variables.
+- Avoid exposing internal errors.
+
+### Firebase security
+
+If Firebase is used:
+
+- Implement restrictive Firestore security rules.
+- Implement restrictive Storage security rules.
+- Do not allow unrestricted reads or writes.
+- Protect administrative operations.
+- Validate user ownership.
+- Use Firebase Authentication correctly.
+- Never place service account credentials in frontend code.
+
+### Deployment security
+
+Configure appropriate security headers:
+
+- Content-Security-Policy.
+- Strict-Transport-Security.
+- X-Content-Type-Options.
+- Referrer-Policy.
+- Permissions-Policy.
+
+Make sure the Content Security Policy supports only the resources genuinely required by the application.
+
+Do not introduce insecure wildcard permissions unnecessarily.
+
+Use HTTPS in production.
+
+Keep .env files out of Git.
+
+Provide a comprehensive .gitignore.
+
+Scan dependencies for known vulnerabilities.
+
+Clearly document remaining security limitations.
+
+Do not claim that a security audit has been completed unless it has actually been performed.
+
+---
+
+# PART 9 — USER EXPERIENCE AND RESPONSIVENESS
+
+The project must support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Do not simply scale down the desktop experience.
+
+Provide appropriate interactions for each device.
+
+Desktop controls:
+
+- WASD.
+- Arrow keys.
+- Mouse camera control.
+- Space for jumping where supported.
+- E for interaction.
+- Escape for closing panels.
+
+Mobile controls:
+
+- Virtual joystick.
+- Touch camera control.
+- Interaction button.
+- Responsive interface.
+- Appropriate touch targets.
+
+Provide a clear controls guide.
+
+Provide conventional navigation as an alternative to 3D exploration.
+
+Visitors must be able to access About, Projects, Skills, Transportation, and Contact without having to complete the game.
+
+Implement:
+
+- Accessible labels.
+- Keyboard accessibility.
+- Visible focus states.
+- Proper color contrast.
+- Reduced-motion support.
+- Semantic HTML.
+- Screen-reader-friendly content.
+- Responsive project panels.
+- Accessible dialogs.
+- Proper error messages.
+
+Prevent motion sickness.
+
+Avoid unnecessary camera movement.
+
+Respect prefers-reduced-motion.
+
+---
+
+# PART 10 — AUDIO AND IMMERSION
+
+Create an optional audio system.
+
+Include:
+
+- Ambient sound.
+- Environmental audio.
+- Interaction sounds.
+- Navigation sounds.
+- Vehicle presentation sounds where appropriate.
+
+Do not autoplay intrusive music.
+
+Audio must require explicit user activation.
+
+Provide mute and volume controls.
+
+Use properly licensed or original sounds.
+
+Ensure audio can be completely disabled without affecting the application.
+
+---
+
+# PART 11 — SEO AND WEB STANDARDS
+
+The website must not depend entirely on its WebGL canvas for meaningful content.
+
+Implement:
+
+- Semantic HTML.
+- Appropriate page title.
+- Meta description.
+- Open Graph metadata.
+- Social sharing metadata.
+- Favicon.
+- robots.txt.
+- sitemap.xml.
+- Canonical URL configuration.
+- Structured data where appropriate.
+- Accessible headings.
+- Meaningful content.
+
+Provide a professional portfolio identity.
+
+Ensure the website is discoverable and shareable.
+
+---
+
+# PART 12 — CODE QUALITY AND PROJECT STRUCTURE
+
+Write exceptionally clean, pure, professional code.
+
+I do not want unnecessary generated code, confusing abstractions, duplicated functionality, or hundreds of meaningless files.
+
+I want a reasonable, well-organized project structure.
+
+Use a structure similar to:
+
+src/
+  app/
+  components/
+    ui/
+    layout/
+    overlays/
+  scene/
+    World/
+    Camera/
+    Player/
+    Physics/
+    Environment/
+    Lighting/
+    Objects/
+  features/
+    about/
+    skills/
+    projects/
+    transportation/
+    laboratory/
+    contact/
+  data/
+  services/
+    api/
+    auth/
+    storage/
+  hooks/
+  stores/
+  types/
+  utils/
+  styles/
+
+public/
+  assets/
+    models/
+    textures/
+    images/
+    audio/
+    fonts/
+
+tests/
+
+Include the appropriate root configuration files.
+
+Do not force this exact structure if a better arrangement is justified.
+
+Keep the application easy to understand and modify.
+
+Use reusable components.
+
+Use strict TypeScript.
+
+Use descriptive names.
+
+Avoid unnecessary dependencies.
+
+Keep environment configuration separate.
+
+Separate data from presentation.
+
+Separate frontend rendering from backend integration.
+
+Create proper error boundaries.
+
+Clean up resources and listeners.
+
+Avoid deprecated APIs.
+
+Do not silence TypeScript errors.
+
+Do not disable lint rules merely to make the project compile.
+
+Do not use placeholder functions where real functionality is expected.
+
+---
+
+# PART 13 — GITHUB AND LOCAL DEVELOPMENT
+
+The project must be immediately usable in Visual Studio Code on Windows.
+
+I want to be able to:
+
+1. Open the project folder in VS Code.
+2. Open the integrated terminal.
+3. Install dependencies.
+4. Start the development server.
+5. Open the local website.
+6. Work on the code.
+7. Build the production version.
+8. Push the project to GitHub.
+
+Provide a complete, working package.json.
+
+Provide the correct scripts.
+
+At minimum, where supported:
+
+- npm run dev
+- npm run build
+- npm run preview
+- npm run lint
+- npm run typecheck
+- npm run test
+
+Provide clear instructions for Windows PowerShell.
+
+Do not assume that I use Ubuntu or Linux.
+
+Do not require unnecessary manual configuration.
+
+Do not require paid software to run the initial project.
+
+Ensure the development server works from a fresh installation.
+
+Ensure the production build works independently of the development server.
+
+Create a complete .gitignore.
+
+Do not include:
+
+- node_modules.
+- dist.
+- .env.
+- .env.local.
+- Private credentials.
+- Temporary files.
+- Build caches.
+- Sensitive configuration.
+
+Prepare the repository for a clean GitHub push.
+
+Do not include huge unnecessary binary assets.
+
+Document any large assets that must be obtained separately.
+
+---
+
+# PART 14 — VERCEL AND NETLIFY DEPLOYMENT
+
+Make deployment as straightforward as possible.
+
+Prepare the project for both platforms.
+
+### Vercel
+
+Configure:
+
+- Build command.
+- Output directory.
+- SPA routing where necessary.
+- Environment variables.
+- Security headers.
+- Asset caching.
+- Production configuration.
+
+### Netlify
+
+Configure:
+
+- Build command.
+- Publish directory.
+- SPA redirects where necessary.
+- Environment variables.
+- Security headers.
+- Asset caching.
+- Production configuration.
+
+Include all necessary configuration files.
+
+Do not configure both platforms in a way that conflicts.
+
+Make sure static assets, 3D models, fonts, textures, and images load correctly in production.
+
+Ensure direct access to routes works.
+
+Do not rely on local development paths.
+
+Test the actual production build locally.
+
+---
+
+# PART 15 — TESTING AND BUG ELIMINATION
+
+I want you to test the project as thoroughly as your environment permits.
+
+Do not merely inspect the code visually.
+
+Run actual commands.
+
+Test the actual application.
+
+Use:
+
+- TypeScript checks.
+- ESLint.
+- Vitest.
+- React Testing Library.
+- Playwright.
+- Browser testing.
+- Performance profiling.
+- Accessibility checks.
+- Dependency vulnerability checks.
+
+Test:
+
+1. Initial application loading.
+2. Navigation.
+3. Player movement.
+4. Camera behavior.
+5. Physics.
+6. Object interactions.
+7. Project details.
+8. Vehicle loading.
+9. Vehicle customization.
+10. Vehicle comparison.
+11. Responsive layouts.
+12. Touch controls.
+13. Contact functionality.
+14. Form validation.
+15. WebGL fallback.
+16. Asset loading failures.
+17. Production routing.
+18. Local development.
+19. Environment configuration.
+20. Security-related behavior.
+
+Fix discovered errors.
+
+Re-run relevant tests after making corrections.
+
+Do not hide errors.
+
+Do not remove features just because they are difficult to debug.
+
+If something cannot be verified in your execution environment, explicitly state that it remains unverified.
+
+Do not claim that every device or browser has been tested when that is not true.
+
+---
+
+# PART 16 — THE README: EXTREMELY IMPORTANT
+
+Create a very detailed, professional README.md.
+
+It must be sufficiently comprehensive that another developer can clone the repository and understand how to run, modify, and deploy the application without repeatedly asking questions.
+
+Include:
+
+1. Project name.
+2. Project overview.
+3. Main objectives.
+4. Features.
+5. Technology stack.
+6. Architecture explanation.
+7. Folder structure.
+8. Prerequisites.
+9. Windows installation instructions.
+10. VS Code setup.
+11. Dependency installation.
+12. Development server startup.
+13. Local URL.
+14. Production build.
+15. Preview command.
+16. Testing instructions.
+17. Environment variables.
+18. API configuration.
+19. Firebase setup, if used.
+20. Authentication setup, if used.
+21. Storage configuration.
+22. 3D asset management.
+23. Vehicle model integration.
+24. Asset optimization.
+25. Adding new projects.
+26. Adding new vehicles.
+27. Customizing vehicle colors.
+28. Adding wheel configurations.
+29. Updating portfolio content.
+30. Performance optimization.
+31. Security practices.
+32. GitHub instructions.
+33. Vercel deployment.
+34. Netlify deployment.
+35. Troubleshooting.
+36. Known limitations.
+37. Future extension points.
+38. License and third-party asset attribution.
+
+Include actual commands.
+
+Include example environment variable names without exposing secrets.
+
+Ensure every README instruction corresponds to the actual implementation.
+
+Do not write documentation for functionality that does not exist.
+
+---
+
+# PART 17 — FINAL QUALITY STANDARD
+
+The final application must be evaluated against the following requirements.
+
+VISUAL QUALITY:
+
+- Original creative identity.
+- Beautiful 3D environments.
+- Convincing realistic vehicles.
+- Premium presentation.
+- Excellent typography.
+- Clean interface.
+- Consistent visual language.
+- No unnecessary clutter.
+
+FUNCTIONAL QUALITY:
+
+- Working navigation.
+- Working player controls.
+- Working physics.
+- Working interactions.
+- Working project presentations.
+- Working transportation exhibition.
+- Working vehicle configurator.
+- Working comparison interface.
+- Working contact experience as configured.
+
+TECHNICAL QUALITY:
+
+- Clean code.
+- Strong TypeScript typing.
+- Maintainable architecture.
+- Compatible dependencies.
+- No avoidable console errors.
+- No avoidable build errors.
+- No memory leaks.
+- No unnecessary dependencies.
+
+PERFORMANCE:
+
+- Optimized initial loading.
+- Optimized models.
+- Optimized textures.
+- Efficient rendering.
+- Adaptive quality.
+- Responsive interactions.
+- Mobile optimization.
+- Graceful fallback.
+
+SECURITY:
+
+- No exposed secrets.
+- No fake authentication.
+- No insecure administrative operations.
+- Secure configuration.
+- Validated data.
+- Appropriate permissions.
+- Dependency auditing.
+- Secure deployment configuration.
+
+DELIVERY:
+
+- Complete source code.
+- Complete folder structure.
+- Working local setup.
+- GitHub-ready repository.
+- Vercel-ready configuration.
+- Netlify-ready configuration.
+- Detailed README.
+- Tests and actual test results.
+- Clear setup instructions.
+- Honest documentation of anything still requiring external configuration.
+
+---
+
+# PART 18 — HOW I WANT YOU TO EXECUTE THIS ASSIGNMENT
+
+This is one complete development assignment.
+
+You may internally organize your work into milestones, but do not stop at the end of a milestone waiting for me to approve the next one.
+
+Proceed continuously until you have completed as much of the actual application as the available tools and environment allow.
+
+Think before implementing.
+
+Inspect the workspace first.
+
+Preserve useful existing files.
+
+Create the architecture.
+
+Implement the complete application.
+
+Install dependencies where supported.
+
+Run it.
+
+Inspect it.
+
+Test it.
+
+Fix errors.
+
+Optimize it.
+
+Document it.
+
+Prepare deployment.
+
+If you encounter an external limitation, work around it without compromising security.
+
+If an API key is necessary, ask me for it only when you reach the point where it is genuinely needed. Continue implementing everything else.
+
+If a 3D asset is unavailable, use an appropriate original procedural alternative or a documented asset integration point. Never invent a working external asset URL.
+
+If authentication or cloud storage cannot be activated without credentials, implement the appropriate integration architecture and make sure the public portfolio continues functioning without them.
+
+If the environment cannot execute a particular test, explain that limitation instead of pretending the test passed.
+
+Do not sacrifice code quality to produce more files.
+
+Do not sacrifice performance to make the world larger.
+
+Do not sacrifice security to make an integration easier.
+
+Do not sacrifice realism through careless asset selection.
+
+Do not sacrifice usability for visual effects.
+
+Do not sacrifice accessibility for 3D immersion.
+
+Use your strongest engineering judgment throughout the entire assignment.
+
+# THE FINAL GOAL
+
+I want NEXUS to become a genuinely exceptional creative developer portfolio.
+
+A visitor should be able to enter an extraordinary 3D world, explore its environments, discover interactive installations, inspect professional projects, and experience a highly realistic Future of Transportation exhibition.
+
+They should be able to explore vehicles, customize their paint and wheels, inspect their details, compare specifications, and experience different transportation environments.
+
+The website should communicate that its creator understands software engineering, creative development, 3D graphics, interaction design, performance optimization, and professional product development.
+
+I want the experience to be memorable, technically impressive, visually sophisticated, and genuinely usable.
+
+Make it feel like a finished digital product, not a coding experiment.
+
+Take your time.
+
+Think deeply.
+
+Engineer carefully.
+
+Write clean code.
+
+Test thoroughly.
+
+Fix problems.
+
+Optimize everything that reasonably needs optimization.
+
+Protect everything that needs protection.
+
+Document everything.
+
+Deliver the most complete and polished result possible.
+
+**BUILD THE ACTUAL PROJECT NOW. DO NOT STOP AT THE PLAN.**

@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "description": "Registry of locally hosted licensed GLB vehicle models. Add .glb filenames to the available array once placed in /public/assets/models/vehicles/.",
+  "available": []
+}

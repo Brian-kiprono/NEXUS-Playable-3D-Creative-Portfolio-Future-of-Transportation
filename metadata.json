@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS — Playable 3D Creative Portfolio & Future of Transportation",
+  "description": "An explorable 3D creative engineering portfolio and interactive Future of Transportation mobility exhibition with real-time PBR vehicle configurator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

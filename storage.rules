@@ -1,0 +1,25 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isAdmin() {
+      return request.auth != null && (
+        request.auth.token.admin == true ||
+        request.auth.token.role == 'admin'
+      );
+    }
+
+    match /nexus/{folder}/{fileName} {
+      allow read: if true;
+      allow write: if isAdmin()
+        && folder in ['vehicles', 'projects', 'media']
+        && (
+          (request.resource.contentType.matches('image/(webp|png|jpeg)') && request.resource.size <= 5 * 1024 * 1024)
+          || (request.resource.contentType in ['model/gltf-binary', 'model/gltf+json', 'application/octet-stream'] && request.resource.size <= 25 * 1024 * 1024)
+        );
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
